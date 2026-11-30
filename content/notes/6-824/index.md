@@ -25,7 +25,7 @@ tags:
 - [Fault-tolerant Key/Value Service](https://pdos.csail.mit.edu/6.824/labs/lab-kvraft.html)
 - [Sharded Key/Value Service](https://pdos.csail.mit.edu/6.824/labs/lab-shard.html)
 
-我的实现通过所有 test，将代码 push 在了我的 [github 仓库](https://github.com/Leager-zju/MIT6.824)中，并写了说明文档：
+我的实现通过所有 test，将代码 push 在了我的 [github 仓库](https://github.com/LeagerX/MIT6.824)中，并写了说明文档：
 
 - [Lab1 doc](/notes/6-824lab1/)
 - [Lab2 doc](/notes/6-824lab2/)

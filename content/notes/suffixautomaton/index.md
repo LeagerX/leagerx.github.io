@@ -171,4 +171,4 @@ SAM 是处理字符串问题的利器，根据前文提到的几条性质，其�
 5. 最长公共子串；
 6. ...
 
-所有的实现代码放在了[仓库](https://github.com/Leager-zju/DataStructures/tree/main/SuffixAutomaton)中。只能说，理解 parent 和 next 很关键。
+所有的实现代码放在了[仓库](https://github.com/LeagerX/DataStructures/tree/main/SuffixAutomaton)中。只能说，理解 parent 和 next 很关键。

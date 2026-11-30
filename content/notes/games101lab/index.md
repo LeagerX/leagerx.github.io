@@ -10,7 +10,7 @@ categories:
 tags:
 ---
 
-[>>> Github 传送门<<<](https://github.com/Leager-zju/GAMES101)
+[>>> Github 传送门<<<](https://github.com/LeagerX/GAMES101)
 
 <!--more-->
 

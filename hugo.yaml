@@ -1,4 +1,4 @@
-baseURL: "https://leager-zju.github.io/"
+baseURL: "https://leagerx.github.io/"
 languageCode: "zh-CN"
 defaultContentLanguage: "zh-cn"
 title: "Leager / Field Notes"
@@ -46,7 +46,7 @@ params:
   author: "Leager"
   description: "关于系统、图形学、游戏开发与持续学习的个人知识库。"
   accent: "#8bf5c9"
-  repository: "https://github.com/Leager-zju/Leager-zju.github.io"
+  repository: "https://github.com/LeagerX/leagerx.github.io"
   since: 2022
   math: true
   showReadingTime: true
